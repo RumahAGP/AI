@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Pakar Diagnosa Medis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>🩺 Sistem Pakar Diagnosa Medis</h1>
+            <p>Konsultasi kesehatan dengan pertanyaan bertahap</p>
+            <hr>
+        </header>
+
+        <!-- STEP 1 -->
+        <div id="step1" class="step active">
+            <div class="welcome-section">
+                <h2>Selamat Datang di Konsultasi Medis</h2>
+                <p>Sistem akan menanyakan gejala secara bertahap dengan jawaban Ya/Tidak.</p>
+
+                <div class="features">
+                    <div class="feature">
+                        <span>🎯</span>
+                        <p>Diagnosis Akurat</p>
+                    </div>
+                    <div class="feature">
+                        <span>⚡</span>
+                        <p>Proses Cepat</p>
+                    </div>
+                    <div class="feature">
+                        <span>🩺</span>
+                        <p>Berdasar Penelitian</p>
+                    </div>
+                </div>
+
+                <button id="startBtn" class="btn-main">Mulai Konsultasi</button>
+            </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div id="step2" class="step">
+            <div class="consultation-section">
+
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-text">
+                        Pertanyaan <span id="currentQuestion">1</span> dari 
+                        <span id="totalQuestions">0</span>
+                    </div>
+                </div>
+
+                <div class="question-container">
+                    <div class="question-header">
+                        <h3 id="questionCategory">Gejala</h3>
+                        <h2 id="questionText">Pertanyaan...</h2>
+                    </div>
+
+                    <div class="options-container">
+                        <button class="option-btn yes-btn" data-answer="yes">✅ Ya</button>
+                        <button class="option-btn no-btn" data-answer="no">❌ Tidak</button>
+                    </div>
+
+                    <div class="current-analysis">
+                        🔍 Sistem menganalisis: <span id="analysisText">-</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div id="step3" class="step">
+            <div class="results-section">
+                <h2>Hasil Diagnosis</h2>
+
+                <div class="diagnosis-card">
+                    <div class="diagnosis-header">
+                        <h3 id="finalDiagnosis">-</h3>
+
+                        <div class="confidence-level">
+                            <div class="confidence-bar">
+                                <div class="confidence-fill" id="confidenceFill"></div>
+                            </div>
+                            <span class="confidence-text" id="confidenceText">0%</span>
+                        </div>
+                    </div>
+
+                    <div class="diagnosis-details">
+
+                        <div class="detail-section">
+                            <h4>📋 Penjelasan Medis</h4>
+                            <p id="diagnosisExplanation">-</p>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4>🩺 Gejala yang Dilaporkan</h4>
+                            <div class="symptoms-list" id="reportedSymptoms"></div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4>💊 Rekomendasi Penanganan</h4>
+                            <div class="treatment-list" id="treatmentList"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button id="restartBtn" class="btn-main">Konsultasi Ulang</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <hr>
+            <p>© 2025 Sistem Pakar Medis. Semua hak cipta dilindungi.</p>
+            <p>Aplikasi ini bersifat edukasi dan tidak menggantikan dokter.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
